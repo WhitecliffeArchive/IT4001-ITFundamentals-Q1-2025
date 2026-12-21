@@ -31,7 +31,7 @@ This repository preserves the original academic work and supporting materials fo
 
 | Assessment | Score | Grade | Weight |
 |---|---:|---:|---:|
-| Project Plan & Presentation | **13/13** | ![100%](https://img.shields.io/badge/100%25-238636?style=flat-square) | 50% |
+| Project Plan | **13/13** | ![100%](https://img.shields.io/badge/100%25-238636?style=flat-square) | 50% |
 | Presentation | **12/12** | ![100%](https://img.shields.io/badge/100%25-238636?style=flat-square) | 50% |
 
 <p align="center">
@@ -76,9 +76,10 @@ The following is a plain-language summary of the work represented in this archiv
 <details>
 <summary><strong>📝 | Assessment Briefs</strong></summary>
 
-| Assessment | What it involved | Weight | Brief |
-|---|---|---:|---|
-| **Assignment I: Project Plan & Presentation** | Prepare project planning material and present a cybersecurity-related project. | See report | [View the course outline (PDF)](Course%20Context/Course%20Outline_%20IT4001%20IT%20Fundamentals%20-%20Q1%202025.pdf) |
+| Assessment | What it involved | Weight |
+|---|---|---:|
+| **Assignment I: Project Plan** | Prepare project planning material. | 50% |
+| **Assignment II: Presentation** | Present a cybersecurity-related project. | 50% |
 
 </details>
 
